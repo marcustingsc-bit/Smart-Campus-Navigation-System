@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F7FB"
+    android:padding="6dp">
+
+
+    <!-- TITLE -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Level 4 Navigation"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="#3D3944"
+        android:layout_marginTop="8dp" />
+
+
+    <!-- ROUTE -->
+
+    <TextView
+        android:id="@+id/txtRoute"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Android Lab → Lift"
+        android:textSize="17sp"
+        android:gravity="center"
+        android:textColor="#3D3944"
+        android:layout_marginTop="5dp" />
+
+
+    <!-- CURRENT LOCATION -->
+
+    <TextView
+        android:id="@+id/txtCurrentPosition"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📍 You are here: Android Lab"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="#2196F3"
+        android:gravity="center"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="6dp" />
+
+
+    <TextView
+        android:id="@+id/txtLocalizationStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="6dp"
+        android:text="BLE: waiting for location permission"
+        android:textColor="#5B6070"
+        android:textSize="12sp"
+        android:gravity="center" />
+
+    <!-- FLOOR MAP -->
+
+    <com.example.smartcampusnavigation.RouteMapView
+        android:id="@+id/routeMapView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+
+    <!-- CAMERA -->
+
+    <Button
+        android:id="@+id/btnCameraMode"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="OPEN CAMERA NAVIGATION"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6C4CCF"
+        android:layout_margin="8dp" />
+
+
+</LinearLayout>

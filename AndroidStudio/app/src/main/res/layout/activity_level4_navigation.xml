@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="#F7F7FB"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="STEP 2 OF 2 • LEVEL 4"
+        android:textStyle="bold"
+        android:textColor="#6C4CCF"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Level 4 Navigation"
+        android:textStyle="bold"
+        android:textColor="#292431"
+        android:textSize="21sp" />
+
+    <TextView
+        android:id="@+id/txtLevel4Route"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Lift → Android Lab"
+        android:textColor="#393544"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/txtLevel4Current"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Starting on Level 4"
+        android:textColor="#2196F3"
+        android:textSize="12sp" />
+
+    <!-- CameraX preview plus a flat 2D navigation arrow, not spatial 3D AR -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="6dp"
+        android:background="#202028">
+
+        <androidx.camera.view.PreviewView
+            android:id="@+id/level4CameraPreview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:implementationMode="compatible" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:layout_margin="8dp"
+            android:padding="7dp"
+            android:background="#C06C4CCF"
+            android:text="AR CAMERA (2D OVERLAY)"
+            android:textSize="11sp"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/txtLevel4ArArrow"
+            android:layout_width="120dp"
+            android:layout_height="140dp"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="↑"
+            android:textSize="105sp"
+            android:textStyle="bold"
+            android:textColor="#B66CFF" />
+
+        <TextView
+            android:id="@+id/txtLevel4ArMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:visibility="gone"
+            android:gravity="center"
+            android:background="#CC000000"
+            android:padding="9dp"
+            android:text="Follow route to Android Lab"
+            android:textSize="13sp"
+            android:textColor="#FFFFFF" />
+    </FrameLayout>
+
+    <!-- BLE turn-by-turn message. Hidden until a checkpoint is CONFIRMED.
+         BleGuidanceBanner attaches a persistent purple card here, BELOW camera. -->
+    <FrameLayout
+        android:id="@+id/level4BleGuidanceSlot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="3dp"
+        android:visibility="gone" />
+
+    <!-- Red route and the latest BLE-confirmed blue position. -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="6dp"
+        android:background="#FFFFFF">
+
+        <!-- Zoom controls (+, -, Reset), pinch-to-zoom and dragging.
+             The RouteMapView remains the same view and keeps its route/blue marker. -->
+        <com.example.smartcampusnavigation.ZoomableNavigationMap
+            android:id="@+id/level4ZoomableMap"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <com.example.smartcampusnavigation.RouteMapView
+                android:id="@+id/level4MapView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </com.example.smartcampusnavigation.ZoomableNavigationMap>
+
+        <TextView
+            android:id="@+id/txtLevel4Tracking"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:background="#E8FFFFFF"
+            android:padding="6dp"
+            android:gravity="center"
+            android:text="Loading BLE and route…"
+            android:textColor="#333333"
+            android:textSize="10sp" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/txtLevel4Instruction"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Follow the red path to Android Lab"
+        android:textSize="11sp"
+        android:textColor="#444444"
+        android:maxLines="3"
+        android:padding="5dp" />
+
+    <TextView
+        android:id="@+id/txtAutoBleStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="44dp"
+        android:layout_marginBottom="4dp"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="BLE check starts automatically after Level 4 confirmation"
+        android:background="#EAE5FA"
+        android:textColor="#443079"
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/btnFinishLevel4"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="2dp"
+        android:text="SCAN CLASSROOM QR TO CONFIRM"
+        android:backgroundTint="#6C4CCF"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="12sp" />
+</LinearLayout>

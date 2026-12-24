@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+
+        <!-- =============================== -->
+        <!-- TITLE -->
+        <!-- =============================== -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Indoor Positioning Test"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1B1834"
+            android:gravity="center"
+            android:layout_marginTop="25dp" />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="● LIVE BLE POSITIONING"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#388E3C"
+            android:gravity="center"
+            android:layout_marginTop="8dp" />
+
+
+        <RadioGroup
+            android:id="@+id/rgCampus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            android:gravity="center">
+            <RadioButton
+                android:id="@+id/rbTropic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tropic City L6"
+                android:checked="true"
+                android:paddingEnd="12dp" />
+            <RadioButton
+                android:id="@+id/rbStampin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Stampin L4" />
+        </RadioGroup>
+
+        <!-- =============================== -->
+        <!-- STATUS -->
+        <!-- =============================== -->
+
+        <TextView
+            android:id="@+id/txtScanStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status: Starting..."
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#1B1834"
+            android:gravity="center"
+            android:layout_marginTop="20dp" />
+
+
+        <!-- =============================== -->
+        <!-- CURRENT AREA -->
+        <!-- =============================== -->
+
+        <TextView
+            android:id="@+id/txtCurrentArea"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Current Area: Detecting..."
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#6C4CCF"
+            android:gravity="center"
+            android:layout_marginTop="20dp" />
+
+
+        <TextView
+            android:id="@+id/txtPositionStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculating position..."
+            android:textSize="15sp"
+            android:textColor="#777777"
+            android:gravity="center"
+            android:layout_marginTop="5dp" />
+
+
+        <!-- =============================== -->
+        <!-- MAP -->
+        <!-- =============================== -->
+
+        <com.example.smartcampusnavigation.BeaconTrackView
+            android:id="@+id/beaconTrackView"
+            android:layout_width="match_parent"
+            android:layout_height="230dp"
+            android:layout_marginTop="25dp"
+            android:background="#FFFFFF" />
+
+
+        <!-- =============================== -->
+        <!-- ANDROID LAB BEACON -->
+        <!-- =============================== -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:layout_marginTop="20dp">
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/txtBeaconAName"
+                android:text="Computer Lab 4 Beacon"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/txtBeaconAMac"
+                android:text="02:00:00:00:04:02"
+                android:textSize="14sp"
+                android:textColor="#777777"
+                android:layout_marginTop="5dp" />
+
+
+            <TextView
+                android:id="@+id/txtAndroidLabRssi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="RSSI: --"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#6C4CCF"
+                android:layout_marginTop="10dp" />
+
+
+            <TextView
+                android:id="@+id/txtAndroidLabDistance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Distance: --"
+                android:textSize="16sp"
+                android:textColor="#666666"
+                android:layout_marginTop="5dp" />
+
+        </LinearLayout>
+
+
+        <!-- =============================== -->
+        <!-- LIFT BEACON -->
+        <!-- =============================== -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:layout_marginTop="15dp">
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/txtBeaconBName"
+                android:text="Lift 1 / Lift 2 Beacon"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/txtBeaconBMac"
+                android:text="02:00:00:00:04:01"
+                android:textSize="14sp"
+                android:textColor="#777777"
+                android:layout_marginTop="5dp" />
+
+
+            <TextView
+                android:id="@+id/txtLiftRssi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="RSSI: --"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#6C4CCF"
+                android:layout_marginTop="10dp" />
+
+
+            <TextView
+                android:id="@+id/txtLiftDistance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Distance: --"
+                android:textSize="16sp"
+                android:textColor="#666666"
+                android:layout_marginTop="5dp" />
+
+        </LinearLayout>
+
+
+        <!-- =============================== -->
+        <!-- INFO -->
+        <!-- =============================== -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/txtGuide"
+            android:text="Tropic City L6: Lab 4 and the shared Lift area. Both devices are scanned automatically. The blue dot is a proximity estimate, not a precise position."
+            android:textSize="15sp"
+            android:textColor="#666666"
+            android:gravity="center"
+            android:padding="15dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="30dp" />
+
+
+    </LinearLayout>
+
+</ScrollView>

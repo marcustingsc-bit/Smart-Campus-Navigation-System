@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F7F7FB" android:fillViewport="true" android:id="@+id/homeRoot">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="30dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp" android:background="@drawable/header_gradient" android:id="@+id/homeHeader" android:paddingBottom="50dp">
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/btnProfile" android:layout_width="55dp" android:layout_height="55dp" android:gravity="center" android:text="👤" android:textSize="30sp" android:background="@drawable/card_background" />
+        <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <TextView android:id="@+id/btnNotification" android:layout_width="55dp" android:layout_height="55dp" android:gravity="center" android:text="🔔" android:textSize="27sp" android:background="@drawable/card_background" />
+      </LinearLayout>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TAHOTECH\nSmart Campus Navigation" android:textColor="#FFFFFF" android:textSize="27sp" android:textStyle="bold" android:layout_marginTop="28dp" />
+      <TextView android:id="@+id/txtWelcome" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Welcome, User" android:textColor="#FFFFFF" android:textSize="19sp" android:layout_marginTop="18dp" />
+      <TextView android:id="@+id/txtCurrentLocation" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="📍 Current Location: Not detected" android:textColor="#FFFFFF" android:textSize="16sp" android:layout_marginTop="15dp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginTop="-35dp" android:background="@drawable/card_background" android:elevation="8dp">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="📍  Where do you want to go?" android:textSize="21sp" android:textStyle="bold" android:textColor="#1B1834" />
+      <Button android:id="@+id/btnStartNavigation" android:layout_width="match_parent" android:layout_height="58dp" android:text="START NAVIGATION" android:textSize="16sp" android:textStyle="bold" android:textColor="#FFFFFF" android:backgroundTint="#6C4CCF" android:layout_marginTop="22dp" />
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="All Services" android:textSize="24sp" android:textStyle="bold" android:textColor="#1B1834" android:layout_marginStart="18dp" android:layout_marginTop="30dp" android:layout_marginBottom="15dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="12dp">
+      <LinearLayout android:id="@+id/btnFacilities" android:layout_width="0dp" android:layout_height="112dp" android:layout_weight="1" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="@drawable/card_background" android:clickable="true" android:focusable="true">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🏢" android:textSize="37sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Facilities" android:textSize="15sp" android:textStyle="bold" android:textColor="#1B1834" android:layout_marginTop="8dp" />
+      </LinearLayout>
+      <LinearLayout android:id="@+id/btnViewCampusMap" android:layout_width="0dp" android:layout_height="112dp" android:layout_weight="1" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="@drawable/card_background" android:contentDescription="View Campus Map" android:clickable="true" android:focusable="true">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🗺️" android:textSize="37sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="View Map" android:textSize="15sp" android:textStyle="bold" android:textColor="#1B1834" android:layout_marginTop="8dp" />
+      </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="12dp" android:paddingEnd="12dp">
+      <LinearLayout android:id="@+id/btnFavourites" android:layout_width="0dp" android:layout_height="112dp" android:layout_weight="1" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="@drawable/card_background" android:clickable="true" android:focusable="true">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="❤️" android:textSize="37sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Favourites" android:textSize="15sp" android:textStyle="bold" android:textColor="#1B1834" android:layout_marginTop="8dp" />
+      </LinearLayout>
+      <LinearLayout android:id="@+id/btnAnnouncements" android:layout_width="0dp" android:layout_height="112dp" android:layout_weight="1" android:layout_margin="5dp" android:orientation="vertical" android:gravity="center" android:background="@drawable/card_background" android:clickable="true" android:focusable="true">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📢" android:textSize="37sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Announcements" android:textSize="15sp" android:textStyle="bold" android:textColor="#1B1834" android:layout_marginTop="8dp" />
+      </LinearLayout>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Recent Route" android:textSize="24sp" android:textStyle="bold" android:textColor="#1B1834" android:layout_marginStart="18dp" android:layout_marginTop="30dp" android:layout_marginBottom="15dp" />
+    <LinearLayout android:id="@+id/btnRecentRoute" android:layout_width="match_parent" android:layout_height="100dp" android:orientation="horizontal" android:gravity="center_vertical" android:padding="18dp" android:layout_marginStart="18dp" android:layout_marginEnd="18dp" android:background="@drawable/card_background" android:elevation="3dp">
+      <TextView android:layout_width="65dp" android:layout_height="wrap_content" android:text="🗺️" android:textSize="35sp" android:gravity="center" />
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Android Lab → Lift" android:textSize="17sp" android:textStyle="bold" android:textColor="#1B1834" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Level 4 Indoor Navigation" android:textSize="14sp" android:textColor="#777777" android:layout_marginTop="4dp" />
+      </LinearLayout>
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:textSize="35sp" android:textColor="#6C4CCF" />
+    </LinearLayout>
+  </LinearLayout>
+</ScrollView>

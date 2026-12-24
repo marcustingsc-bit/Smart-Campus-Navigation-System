@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F7FB"
+    android:keepScreenOn="true"
+    android:padding="10dp">
+
+
+    <!-- CURRENT FLOOR -->
+
+    <TextView
+        android:id="@+id/txtCurrentFloor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LEVEL 1"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#1B1834"
+        android:gravity="center"
+        android:layout_marginTop="15dp" />
+
+
+    <!-- TRANSITION -->
+
+    <TextView
+        android:id="@+id/txtTransitionStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📍 Current Location: Level 1 Lift"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="#2196F3"
+        android:gravity="center"
+        android:layout_marginTop="8dp" />
+
+
+    <!-- LEVEL 1 SIGNAL -->
+
+    <TextView
+        android:id="@+id/txtLevel1Signal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Level 1 Lift Beacon: --"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:layout_marginTop="10dp" />
+
+
+    <!-- LEVEL 4 SIGNAL -->
+
+    <TextView
+        android:id="@+id/txtLevel4Signal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Level 4 Lift Beacon: --"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:layout_marginTop="4dp" />
+
+
+    <!-- SCHOOL FLOOR MAP -->
+
+    <com.example.smartcampusnavigation.RouteMapView
+        android:id="@+id/floorMapView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="10dp" />
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Floor switching is automatic using BLE Beacons."
+        android:textSize="14sp"
+        android:textColor="#777777"
+        android:gravity="center"
+        android:padding="10dp" />
+
+</LinearLayout>

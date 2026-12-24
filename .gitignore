@@ -1,33 +1,89 @@
-# Gradle files
+# Android Studio and build products
 .gradle/
-build/
-
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.apk
-output.json
-
-# IntelliJ
-*.iml
 .idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+.kotlin/
+*.iml
+local.properties
+build/
+out/
+captures/
+.cxx/
+.externalNativeBuild/
+*.apk
+*.apks
+*.aab
+*.dex
+*.class
+*.hprof
+*.aar
+*.jar
+!gradle-wrapper.jar
 
-# Keystore files
+# Machine-specific Firebase configuration and local overrides
+google-services.json
+firebase-config.js
+firebase-config.local.js
+*.local.php
+.env
+.env.*
+!.env.example
+scns-private/
+private/
+serviceAccount*.json
+service-account*.json
+*service-account*.json
+*service_account*.json
+*firebase-adminsdk*.json
+*credentials*.json
+*.key
+*.pem
 *.jks
 *.keystore
+*.pfx
+*.p12
+key.properties
+keystore.properties
+signing.properties
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+# Web and Firebase tooling
+node_modules/
+vendor/
+.firebase/
+.firebaserc
+firebase-debug*.log
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+*.zip
+*.rar
+*.7z
+*.bak
+*.tmp
+*.swp
+*.orig
+Thumbs.db
+.DS_Store
+.vscode/
 
-# Android Profiling
-*.hprof
+# Private map imports and copies of original field material
+AdminWebsite_Xampp/assets/campus-maps/*.webp
+private-assets/
+original-maps/
+private-maps/
+private-photos/
+raw_qr/
+user-exports/
+*.dmp
+*.backup
+# Private map imports and copies of original field material
+AdminWebsite_Xampp/assets/campus-maps/*.webp
+private-assets/
+original-maps/
+private-maps/
+private-photos/
+raw_qr/
+user-exports/
+*.dmp
+*.backup

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#6C4CCF"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/browseBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:gravity="center"
+            android:text="‹"
+            android:textSize="34sp"
+            android:textColor="#FFFFFF"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="EXPLORE CAMPUS"
+            android:textColor="#FFFFFF"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/browseResetZoom"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:gravity="center"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="Reset"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:contentDescription="Reset map zoom" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="10dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Explore TAHOTECH" android:textSize="17sp" android:textStyle="bold" android:textColor="#201B32" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/school_full_name" android:textSize="12sp" android:textColor="#625C72" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/school_malay_name" android:textSize="11sp" android:textColor="#625C72" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/browseStampin" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Stampin" android:textAllCaps="false" />
+            <Button android:id="@+id/browseTropic" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Tropic City" android:textAllCaps="false" />
+        </LinearLayout>
+        <TextView android:id="@+id/browseCampusAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#625C72" android:textSize="13sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/browseLocation" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="View location" android:textAllCaps="false" android:textSize="12sp" />
+            <Button android:id="@+id/browseTour" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Campus tour" android:textAllCaps="false" android:textSize="12sp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/browseAnnouncements" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Announcements" android:textAllCaps="false" android:textSize="12sp" />
+            <Button android:id="@+id/browseFacilities" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Facilities" android:textAllCaps="false" android:textSize="12sp" />
+        </LinearLayout>
+        <TextView android:id="@+id/browseMapMissing" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" android:textColor="#9A3434" android:textSize="13sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/browseFloorTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LEVEL 1"
+        android:gravity="center"
+        android:textColor="#1B1834"
+        android:textStyle="bold"
+        android:textSize="22sp"
+        android:layout_marginTop="10dp" />
+
+    <TextView
+        android:id="@+id/browseFloorDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="9dp"
+        android:textColor="#777583"
+        android:textSize="13sp"
+        android:text="Rooms and facilities on this floor" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF">
+
+        <com.example.smartcampusnavigation.ZoomableFloorView
+            android:id="@+id/browseMapImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="Floor plan map" />
+
+        <LinearLayout
+            android:id="@+id/browseFloorControls"
+            android:layout_width="58dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="9dp"
+            android:orientation="vertical"
+            android:padding="4dp"
+            android:background="#E6FFFFFF"
+            android:elevation="8dp">
+
+            <Button android:id="@+id/browseL1"
+                android:layout_width="50dp" android:layout_height="50dp"
+                android:minHeight="0dp" android:minWidth="0dp"
+                android:padding="0dp" android:text="L1" android:textSize="15sp"
+                android:textAllCaps="false" />
+            <Button android:id="@+id/browseL2"
+                android:layout_width="50dp" android:layout_height="50dp"
+                android:minHeight="0dp" android:minWidth="0dp"
+                android:layout_marginTop="5dp"
+                android:padding="0dp" android:text="L2" android:textSize="15sp"
+                android:textAllCaps="false" />
+            <Button android:id="@+id/browseL3"
+                android:layout_width="50dp" android:layout_height="50dp"
+                android:minHeight="0dp" android:minWidth="0dp"
+                android:layout_marginTop="5dp"
+                android:padding="0dp" android:text="L3" android:textSize="15sp"
+                android:textAllCaps="false" />
+            <Button android:id="@+id/browseL4"
+                android:layout_width="50dp" android:layout_height="50dp"
+                android:minHeight="0dp" android:minWidth="0dp"
+                android:layout_marginTop="5dp"
+                android:padding="0dp" android:text="L4" android:textSize="15sp"
+                android:textAllCaps="false" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="9dp"
+        android:text="Pinch to zoom • Drag to move • Double tap to reset"
+        android:textSize="12sp"
+        android:textColor="#777583" />
+</LinearLayout>

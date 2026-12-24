@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SmartCampusNavigation</string>
+
+    <string name="app_title">Smart Campus Navigation</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">LOGIN</string>
+    <string name="register">REGISTER</string>
+</resources>

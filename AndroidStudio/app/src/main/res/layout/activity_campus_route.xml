@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="#F7F7FB"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/campusRouteTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="4dp"
+        android:text="Tropic City • Level 6"
+        android:textColor="#2B2246"
+        android:textSize="21sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/campusRouteSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="3dp"
+        android:text="Lift 1 → Computer Lab 4"
+        android:textColor="#6C4CCF"
+        android:textSize="14sp" />
+
+    <!-- The two weighted panels split the available height evenly. -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="5dp"
+        android:background="#121212">
+
+        <androidx.camera.view.PreviewView
+            android:id="@+id/campusCameraPreview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:implementationMode="compatible" />
+
+        <TextView
+            android:id="@+id/campusCameraCaption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:background="#AA4A2A8C"
+            android:padding="7dp"
+            android:text="CAMERA NAVIGATION • 2D OVERLAY"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/campusRouteArrow"
+            android:layout_width="120dp"
+            android:layout_height="130dp"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="↑"
+            android:shadowColor="#DDFFFFFF"
+            android:shadowRadius="5"
+            android:textColor="#B87BFF"
+            android:textSize="94sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/campusCameraHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:background="#BB000000"
+            android:gravity="center"
+            android:padding="6dp"
+            android:text="Loading route…"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="6dp"
+        android:background="#FFFFFF">
+
+        <!-- Only the map, red route and blue position are zoomed together. -->
+        <com.example.smartcampusnavigation.ZoomableNavigationMap
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipChildren="true"
+            android:clipToPadding="true">
+
+            <com.example.smartcampusnavigation.RouteMapView
+                android:id="@+id/campusRouteMap"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+        </com.example.smartcampusnavigation.ZoomableNavigationMap>
+
+        <TextView
+            android:id="@+id/campusMapOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:background="#E6FFFFFF"
+            android:gravity="center"
+            android:padding="5dp"
+            android:text="Map • selected start"
+            android:textColor="#3A3154"
+            android:textSize="10sp" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/campusRouteStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxLines="3"
+        android:gravity="center"
+        android:padding="4dp"
+        android:text="Firestore + BLE status"
+        android:textColor="#4E4960"
+        android:textSize="10sp" />
+
+    <!-- BLE anchoring + on-site heading calibration; does not change Firebase routes. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="2dp">
+
+        <Button
+            android:id="@+id/campusBindBeacon"
+            android:visibility="gone"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:backgroundTint="#3E7A89"
+            android:text="自动扫描 BLE（无需手动绑定）"
+            android:textSize="11sp"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/campusCalibrateBearing"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:backgroundTint="#7252B4"
+            android:text="校准相机箭头"
+            android:textSize="11sp"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="4dp">
+
+        <Button
+            android:id="@+id/campusRouteReverse"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:backgroundTint="#7652B3"
+            android:text="REVERSE ROUTE"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/campusRouteBack"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:backgroundTint="#6C4CCF"
+            android:text="BACK"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

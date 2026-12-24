@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#5033a8">
+  <meta name="description" content="TAHOTECH Smart Campus — Administrator Console">
+  <title>TAHOTECH | Smart Campus Admin</title>
+  <link rel="stylesheet" href="./styles.css?v=bug-reports-1">
+</head>
+<body>
+  <div id="setupView" class="screen setup-screen hidden">
+    <div class="setup-card">
+      <div class="brand-mark large">S<span>✦</span></div>
+      <div class="eyebrow">ONE-TIME CONFIGURATION</div>
+      <h1>Connect your Firebase project</h1>
+      <p>The web app is ready. Paste the Firebase <b>Web App configuration</b> from your existing Smart Campus project into <code>firebase-config.js</code> next to <code>app.js</code>.</p>
+      <ol><li>Firebase Console → Project settings → Your apps → Add Web app (&lt;/&gt;)</li><li>Register the web app and copy <code>firebaseConfig</code>.</li><li>Replace the <code>REPLACE_ME</code> values, save and refresh this page.</li></ol>
+      <p class="setup-warning">Do not paste an administrator password or a service-account private key into website files.</p>
+    </div>
+  </div>
+  <div id="loginView" class="screen auth-screen hidden">
+    <section class="auth-intro">
+      <div class="auth-orbit orbit-one"></div><div class="auth-orbit orbit-two"></div>
+      <div class="wordmark"><div class="brand-mark">S<span>✦</span></div><div><strong>TAHOTECH</strong><small>SMART CAMPUS SYSTEM</small></div></div>
+      <div class="auth-copy"><div class="eyebrow light">CENTRAL ADMINISTRATION</div><h1>Campus navigation,<br><em>under one roof.</em></h1><p>Manage campus information and review consent-based BLE checkpoint history with your existing Firebase administrator account.</p><div class="hero-chips"><span>Campus navigation</span><span>Safety monitoring</span><span>Firebase connected</span></div></div>
+      <div class="auth-footer">Sarawak Tun Openg University of Technology</div>
+    </section>
+    <section class="auth-form-wrap"><form id="loginForm" class="auth-form" autocomplete="on"><div class="login-icon">⌘</div><span class="eyebrow">ADMINISTRATOR ACCESS</span><h2>Welcome back</h2><p>Sign in with your existing Firebase admin account.</p>
+      <label for="loginEmail">Email address</label><input id="loginEmail" name="email" type="email" autocomplete="username" placeholder="admin@example.com" required>
+      <label for="loginPassword">Password</label><div class="password-wrap"><input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required><button class="show-pw" type="button" id="togglePassword" aria-label="Show password">Show</button></div>
+      <p id="loginError" class="error-line" role="alert" aria-live="polite"></p><button id="loginBtn" class="btn primary full" type="submit">Sign in to Dashboard <span>→</span></button>
+      <p class="auth-note"><span>🔒</span> Access is verified against <code>admins/{uid}</code> and secured by Firestore Rules.</p>
+    </form></section>
+  </div>
+  <div id="appView" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand"><div class="brand-mark">S<span>✦</span></div><div><strong>TAHOTECH</strong><small>Smart Campus Admin</small></div></div>
+      <div class="nav-caption">WORKSPACE</div><nav id="mainNav" aria-label="Main navigation">
+        <button class="nav-link active" data-section="dashboard"><span class="nav-icon">▦</span> Overview</button>
+        <button class="nav-link" data-section="users"><span class="nav-icon">♙</span> Manage Users</button>
+        <button class="nav-link" data-section="announcements"><span class="nav-icon">◉</span> Announcements</button>
+        <button class="nav-link" data-section="emergency"><span class="nav-icon">♡</span> Emergency Contacts</button>
+        <button class="nav-link" data-section="bugs"><span class="nav-icon">🐞</span> Bug Reports</button>
+        <div class="nav-caption inner">NAVIGATION DATA</div>
+        <button class="nav-link" data-section="facilities"><span class="nav-icon">▤</span> Facilities</button>
+        <button class="nav-link" data-section="routes"><span class="nav-icon">⌁</span> Campus Routes</button>
+        <button class="nav-link" data-section="beacons"><span class="nav-icon">◈</span> BLE Beacons</button>
+        <button class="nav-link" data-section="maps"><span class="nav-icon">▧</span> Campus Maps</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="online-pill"><span class="pulse"></span> Firebase administrator</div><div class="sideline">Smart Campus Navigation<br>Administration Console v1.0</div></div>
+    </aside>
+    <div class="main-layout"><header class="topbar"><div class="top-left"><button id="menuToggle" class="icon-btn mobile-only" aria-label="Toggle menu">☰</button><span class="breadcrumb">Workspace <b>/</b> <span id="crumb">Overview</span></span></div><div class="top-right"><div class="connection" id="connectionStatus"><span class="pulse"></span><span id="syncStatus">Connecting live sync…</span></div><div class="avatar" id="avatar">A</div><div class="account-mini"><b id="adminName">Administrator</b><small id="adminEmail"></small></div><button class="btn subtle small" id="logoutBtn">Log out</button></div></header>
+      <main class="main-content" id="pageContent" tabindex="-1"></main>
+      <footer class="footer">© 2026 TAHOTECH · Smart Campus Navigation System <span>For authorized administrators only</span></footer>
+    </div>
+    <div class="scrim hidden" id="menuScrim"></div>
+  </div>
+  <div class="drawer-scrim hidden" id="drawerScrim"></div><aside class="drawer hidden" id="detailDrawer" aria-label="Details panel" aria-modal="true" role="dialog"><div class="drawer-header"><span id="drawerEyebrow" class="eyebrow">DETAILS</span><button id="drawerClose" class="icon-btn" aria-label="Close details">✕</button></div><div id="drawerBody" class="drawer-body"></div></aside>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js?v=bug-reports-1"></script>
+</body>
+</html>

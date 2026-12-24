@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F7FB">
+
+    <!-- HEADER -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="190dp"
+        android:orientation="vertical"
+        android:gravity="bottom"
+        android:padding="25dp"
+        android:background="@drawable/header_gradient">
+
+        <TextView
+            android:id="@+id/txtRoomName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bedroom 3"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtFloor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="First Floor"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:layout_marginTop="7dp" />
+
+    </LinearLayout>
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+
+            <!-- ROOM INFO -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp"
+                android:background="@drawable/card_background"
+                android:elevation="4dp">
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Room Information"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:textColor="#17142D" />
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Floor"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#777777"
+                    android:layout_marginTop="22dp" />
+
+                <TextView
+                    android:id="@+id/txtDetailFloor"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="First Floor"
+                    android:textSize="18sp"
+                    android:textColor="#17142D"
+                    android:layout_marginTop="5dp" />
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Description"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#777777"
+                    android:layout_marginTop="22dp" />
+
+                <TextView
+                    android:id="@+id/txtDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Bedroom 3 located on the First Floor."
+                    android:textSize="17sp"
+                    android:textColor="#17142D"
+                    android:layout_marginTop="5dp" />
+
+            </LinearLayout>
+
+
+            <!-- ADD FAVOURITE -->
+
+            <Button
+                android:id="@+id/btnAddFavourite"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="❤️  ADD TO FAVOURITES"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#6C4CCF"
+                android:layout_marginTop="25dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

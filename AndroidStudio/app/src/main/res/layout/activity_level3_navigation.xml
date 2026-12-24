@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F7FD"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/level3Back"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="‹ Back"
+            android:textAllCaps="false" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="LEVEL 3 NAVIGATION"
+            android:textColor="#22193C"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/level3DestinationLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="8dp"
+        android:textColor="#22193C"
+        android:textSize="16sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="4dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <Button
+            android:id="@+id/level3ZoomIn"
+            android:layout_width="56dp"
+            android:layout_height="44dp"
+            android:text="+" />
+        <Button
+            android:id="@+id/level3ZoomOut"
+            android:layout_width="56dp"
+            android:layout_height="44dp"
+            android:text="−" />
+        <Button
+            android:id="@+id/level3Reset"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="Reset"
+            android:textAllCaps="false" />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:paddingEnd="12dp"
+            android:text="LEVEL 3"
+            android:textColor="#22193C"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <com.example.smartcampusnavigation.ZoomableRouteContainer
+        android:id="@+id/level3ZoomContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF">
+
+        <com.example.smartcampusnavigation.RouteMapView
+            android:id="@+id/level3RouteMap"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.example.smartcampusnavigation.ZoomableRouteContainer>
+
+    <TextView
+        android:id="@+id/level3StatusLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="65dp"
+        android:gravity="center"
+        android:padding="12dp"
+        android:background="#ECE6FF"
+        android:textColor="#432B83"
+        android:textSize="13sp" />
+
+    <Button
+        android:id="@+id/level3ChangeDestination"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:minHeight="54dp"
+        android:text="CHANGE DESTINATION"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6D4CD3" />
+</LinearLayout>

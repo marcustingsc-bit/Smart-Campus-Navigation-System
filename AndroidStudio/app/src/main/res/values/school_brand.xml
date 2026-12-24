@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="school_short_name">TAHOTECH</string>
+    <string name="school_full_name">Sarawak Tun Openg University of Technology</string>
+    <string name="school_malay_name">Universiti Teknologi Tun Openg Sarawak</string>
+    <string name="school_name_with_acronym">Sarawak Tun Openg University of Technology (TAHOTECH)</string>
+    <string name="campus_system_title">Smart Campus\nNavigation System</string>
+</resources>

@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- INTERNET / FIREBASE -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- CAMERA / AR NAVIGATION -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <!-- BLUETOOTH: ANDROID 11 OR BELOW -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADMIN"
+        android:maxSdkVersion="30" />
+
+    <!-- BLUETOOTH: ANDROID 12+ -->
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+
+    <!-- LOCATION / BLE POSITIONING -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <!-- SMARTPHONE SENSORS -->
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+
+    <!-- FOREGROUND BLE TRACKING -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+
+    <!-- ANDROID 13+ NOTIFICATION PERMISSION / FCM -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- OPTIONAL HARDWARE -->
+    <uses-feature
+        android:name="android.hardware.bluetooth_le"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.location.gps"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartCampusNavigation">
+
+        <!-- QR CODE SCANNER -->
+        <meta-data
+            android:name="com.google.mlkit.vision.DEPENDENCIES"
+            android:value="barcode_ui" />
+
+        <!-- FCM: must match the notification channel created by CampusMessagingService -->
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="campus_announcements_v2" />
+
+        <!-- STARTUP DEVICE REQUIREMENTS (ONLY LAUNCHER) -->
+        <activity
+            android:name=".StartupRequirementsActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- LOGIN / REGISTER / PASSWORD RECOVERY -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ForgotPasswordActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- HOME -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- NAVIGATION -->
+        <activity
+            android:name=".NavigationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Level1NavigationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Level3NavigationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Level4NavigationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".IndoorNavigationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".CameraNavigationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".CampusRouteActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CampusMapBrowserActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FloorTransitionActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- CAMPUS INFORMATION -->
+        <activity
+            android:name=".FacilitiesActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".FacilityDetailActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".FavouritesActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".PublicCampusActivity"
+            android:exported="false" />
+
+        <!-- LEGACY BLE TEST (UNCHANGED) -->
+        <activity
+            android:name=".BeaconTestActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- BLE HISTORY / SAFETY -->
+        <activity
+            android:name=".BeaconTrackingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SafetyMonitoringActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminUserHistoryActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".BeaconTrackingService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <!-- FIREBASE CLOUD MESSAGING: NEW -->
+        <service
+            android:name=".CampusMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <!-- ADMIN -->
+        <activity
+            android:name=".AdminActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

@@ -1,0 +1,640 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ============================== -->
+        <!-- HEADER -->
+        <!-- ============================== -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="170dp"
+            android:orientation="vertical"
+            android:gravity="bottom"
+            android:padding="22dp"
+            android:background="@drawable/header_gradient">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rooms &amp; Facilities"
+                android:textColor="#FFFFFF"
+                android:textSize="29sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Explore i-CATS campus rooms and indoor areas"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:layout_marginTop="7dp" />
+
+        </LinearLayout>
+
+
+        <!-- ============================== -->
+        <!-- LEVEL 1 -->
+        <!-- ============================== -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Level 1"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#1B1834"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:paddingTop="25dp"
+            android:paddingBottom="12dp" />
+
+
+        <LinearLayout
+            android:id="@+id/btnMainEntrance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🚪  Main Entrance"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/btnLT1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏫  LT 1"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/btnLT2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏫  LT 2"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/btnLevel1Lift"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🛗  Lift"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/btnRestaurantLab"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🍽️  Restaurant Lab"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- ============================== -->
+        <!-- LEVEL 2 -->
+        <!-- ============================== -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Level 2"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#1B1834"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:paddingTop="25dp"
+            android:paddingBottom="12dp" />
+
+
+        <LinearLayout
+            android:id="@+id/btnEngineeringLab"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔧  Engineering Laboratory"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/btnC201"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📘  C201"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/btnC202"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📘  C202"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/btnB201"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📘  B201"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- ============================== -->
+        <!-- LEVEL 3 -->
+        <!-- ============================== -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Level 3"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#1B1834"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:paddingTop="25dp"
+            android:paddingBottom="12dp" />
+
+
+        <LinearLayout
+            android:id="@+id/btnAcademicOffice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏢  Academic Office"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/btnA201"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📗  A201"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/btnA206"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📗  A206"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/btnOpenComputerLab"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💻  Open Computer Lab"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- ============================== -->
+        <!-- LEVEL 4 -->
+        <!-- ============================== -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Level 4"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#1B1834"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:paddingTop="25dp"
+            android:paddingBottom="12dp" />
+
+
+        <!-- ANDROID LAB -->
+
+        <LinearLayout
+            android:id="@+id/btnAndroidLab"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🤖  Android Lab"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- IT LECTURE ROOM -->
+
+        <LinearLayout
+            android:id="@+id/btnITLectureRoom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏫  I.T Lecture Room"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- IT OFFICE -->
+
+        <LinearLayout
+            android:id="@+id/btnITOffice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏢  I.T Office"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- OFFICE -->
+
+        <LinearLayout
+            android:id="@+id/btnOffice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏢  Office"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- SOFTWARE ENGINEERING LAB 2 -->
+
+        <LinearLayout
+            android:id="@+id/btnSELab2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🧪  Software Engineering Lab 2"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- SOFTWARE ENGINEERING LAB 1 -->
+
+        <LinearLayout
+            android:id="@+id/btnSELab1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🧪  Software Engineering Lab 1"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- INFORMATION TECHNOLOGY LAB 2 -->
+
+        <LinearLayout
+            android:id="@+id/btnITLab2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💻  Information Technology Lab 2"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- INFORMATION TECHNOLOGY LAB 1 -->
+
+        <LinearLayout
+            android:id="@+id/btnITLab1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💻  Information Technology Lab 1"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- IT LECTURE ROOM A3A01 -->
+
+        <LinearLayout
+            android:id="@+id/btnITLectureRoomA3A01"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏫  I.T Lecture Room (A3A01)"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- LIFT LEVEL 4 -->
+
+        <LinearLayout
+            android:id="@+id/btnLevel4Lift"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🛗  Lift (Level 4)"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+
+        <!-- TOILET -->
+
+        <LinearLayout
+            android:id="@+id/btnLevel4Toilet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="30dp"
+            android:background="@drawable/card_background"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🚻  Toilet"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1B1834" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

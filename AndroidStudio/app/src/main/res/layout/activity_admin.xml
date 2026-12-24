@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/adminRoot" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#F6F1FD">
+    <FrameLayout android:id="@+id/adminHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/admin_ui_header">
+        <ImageView android:id="@+id/adminHeaderArt" android:layout_width="120dp" android:layout_height="100dp" android:layout_gravity="bottom|end" android:src="@drawable/admin_ui_campus_art" android:importantForAccessibility="no"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="22dp" android:paddingBottom="24dp">
+            <ImageView android:id="@+id/adminHeaderIcon" android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/admin_ui_ic_campus" android:importantForAccessibility="no" android:layout_marginEnd="12dp"/>
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:id="@+id/adminTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Admin Dashboard" android:textColor="#FFFFFF" android:textSize="24sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/adminSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="TAHOTECH • Smart Campus Navigation System" android:textColor="#F1E9FF" android:textSize="12sp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <ScrollView android:id="@+id/adminScroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:id="@+id/adminContent" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false"/>
+    </ScrollView>
+</LinearLayout>

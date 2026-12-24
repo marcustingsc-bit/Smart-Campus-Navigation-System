@@ -1,0 +1,6 @@
+Options -Indexes
+# Block other files under /api but allow the POST endpoint below.
+# Use [.] to match a literal dot (no escaping ambiguity).
+<FilesMatch "^(?!push-announcement[.]php$).+">
+  Require all denied
+</FilesMatch>

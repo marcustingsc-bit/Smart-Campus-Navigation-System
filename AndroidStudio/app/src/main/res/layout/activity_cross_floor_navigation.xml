@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#F7F7FB">
+
+    <TextView
+        android:id="@+id/crossTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="STEP 1 OF 2"
+        android:textColor="#6C4CCF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/crossRouteLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Starting point → Lift → Destination"
+        android:textColor="#241E3B"
+        android:textSize="16sp"
+        android:padding="8dp" />
+
+    <com.example.smartcampusnavigation.ZoomableNavigationMap
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF">
+        <com.example.smartcampusnavigation.RouteMapView
+            android:id="@+id/crossFloorMap"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.example.smartcampusnavigation.ZoomableNavigationMap>
+
+    <TextView
+        android:id="@+id/crossStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:minHeight="76dp"
+        android:textColor="#504966"
+        android:textSize="13sp"
+        android:text="Checking Firebase route..." />
+
+    <Button
+        android:id="@+id/crossNext"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:backgroundTint="#6C4CCF"
+        android:text="I REACHED THE DESTINATION FLOOR · CONTINUE"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp" />
+
+    <Button
+        android:id="@+id/crossBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="BACK"
+        android:layout_marginTop="4dp" />
+</LinearLayout>
